@@ -1,9 +1,3 @@
-Home Page
-
-
-![Screenshot 2023-10-30 at 4 59 11 PM](https://github.com/JohnDoe4991/GalictoGear/assets/127167614/99786f30-83f2-4318-85b8-aa83dd6964c3)
-
-
 
 Product Page
 
