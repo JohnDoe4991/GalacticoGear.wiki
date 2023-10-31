@@ -1,1 +1,2 @@
-![Screenshot 2023-10-30 at 3 59 05 PM](https://github.com/JohnDoe4991/GalictoGear/assets/127167614/94d2a153-d390-4c7c-9f38-3cedb420dc87)
+
+![Screenshot 2023-10-31 at 1 53 13 PM](https://github.com/JohnDoe4991/GalacticoGear/assets/127167614/ebaca05f-b8a5-4483-8db9-db679be84ff4)
